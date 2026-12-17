@@ -11,11 +11,12 @@ export const copy = {
     hero: {
       title: 'حمّل أي فيديو أو ملف صوتي مباشرة',
       subtitle: 'الصق رابط المقطع لاختيار دقة الفيديو أو استخراج الصوت بصيغة MP3، بدون إعلانات أو نوافذ منبثقة.',
-      placeholder: 'الصق رابط يوتيوب، تيك توك، X، إنستغرام، أو ابحث بالاسم...',
+      placeholder: 'الصق رابط يوتيوب، تيك توك، X، إنستغرام، فيسبوك، أو أي رابط وسائط...',
       paste: 'لصق',
       go: 'تحليل',
       analyzing: 'جاري التحليل...',
-      supportedLine: 'YouTube · TikTok · X · Instagram · Facebook · SoundCloud · MP4 / MP3',
+      supportedLine:
+        'YouTube · TikTok · X · Instagram · Facebook · Snapchat · Reddit · Pinterest · Twitch · Vimeo · SoundCloud · وأي منصة أخرى',
     },
     shortcuts: {
       sampleVideo: 'تجربة فيديو MP4 مباشر',
@@ -32,7 +33,7 @@ export const copy = {
       readyPresetsSubtitle: 'جرّب تحليل وتنزيل مقاطع جاهزة للتأكد من السرعة والجودة على جهازك.',
       studioSidebarTitle: 'أدوات التحويل والإعدادات',
       converterDesc: 'استخرج الصوت بصيغة MP3 أو M4A أو WAV من أي فيديو على جهازك.',
-      serverStatusDefault: 'يعمل عبر المحرك المدمج والخوادم العامة',
+      serverStatusDefault: 'يعمل عبر yt-dlp وCobalt العام ونهايات جوجل الرسمية',
       serverStatusCustom: 'متصل بخادم استخراج خارجي مخصص',
       cookiesSavedTag: 'Cookies مفعّلة',
     },
@@ -116,11 +117,12 @@ export const copy = {
     hero: {
       title: 'Download any video or audio directly',
       subtitle: 'Paste a media link to pick your video resolution or extract MP3 audio — zero ads or popups.',
-      placeholder: 'Paste a YouTube, TikTok, X, Instagram link or search by title...',
+      placeholder: 'Paste a YouTube, TikTok, X, Instagram, Facebook, or any media link...',
       paste: 'Paste',
       go: 'Analyze',
       analyzing: 'Analyzing...',
-      supportedLine: 'YouTube · TikTok · X · Instagram · Facebook · SoundCloud · MP4 / MP3',
+      supportedLine:
+        'YouTube · TikTok · X · Instagram · Facebook · Snapchat · Reddit · Pinterest · Twitch · Vimeo · SoundCloud · + any platform',
     },
     shortcuts: {
       sampleVideo: 'Test Direct MP4 Video',
@@ -137,7 +139,7 @@ export const copy = {
       readyPresetsSubtitle: 'Try analyzing and downloading real sample streams to test speed and quality.',
       studioSidebarTitle: 'Tools & configuration',
       converterDesc: 'Extract MP3, M4A, or WAV audio tracks from any video stored on your device.',
-      serverStatusDefault: 'Using built-in engine and public relays',
+      serverStatusDefault: 'Powered by yt-dlp, public Cobalt relays & Google endpoints',
       serverStatusCustom: 'Connected to custom extraction server',
       cookiesSavedTag: 'Cookies active',
     },

@@ -110,6 +110,8 @@ export default defineConfig(() => {
     server: {
       hmr: process.env.DISABLE_HMR !== 'true',
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
+      // Allow the Arena preview domain (3000-<sandbox>.e2b.app) plus localhost.
+      allowedHosts: ['.e2b.app', 'localhost'],
     },
   };
 });
