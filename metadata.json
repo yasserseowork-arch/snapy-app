@@ -1,0 +1,6 @@
+{
+  "name": "SnapPure",
+  "description": "تطبيق تحميل وتشغيل وسائط سريع بدون إعلانات مع محول صوت MP3 ومكتبة تشغيل أوفلاين.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

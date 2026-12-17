@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="48" y1="32" x2="464" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#232732"/>
+      <stop offset="100%" stop-color="#0D0F13"/>
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF7A1A"/>
+      <stop offset="100%" stop-color="#FF7A1A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="flameGrad" x1="150" y1="120" x2="390" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF4713"/>
+      <stop offset="55%" stop-color="#FF7417"/>
+      <stop offset="100%" stop-color="#FFB13B"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="118" fill="url(#bgGrad)"/>
+  <rect x="18" y="18" width="476" height="476" rx="116" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="4"/>
+  <circle cx="256" cy="256" r="170" fill="url(#glowGrad)" opacity="0.22"/>
+
+  <!-- Rounded Play Triangle Emblem -->
+  <path
+    d="M158 144.5C158 124.2 180.2 111.7 197.6 122.2L388.4 233.7C405.4 243.7 405.4 268.3 388.4 278.3L197.6 389.8C180.2 400.3 158 387.8 158 367.5V144.5Z"
+    fill="url(#flameGrad)"
+  />
+
+  <!-- Integrated Crisp White Download Arrow -->
+  <path
+    d="M244 178C253.9 178 262 186.1 262 196V258H288.5C299.4 258 305.1 271 297.7 279L257.2 323C250.1 330.7 237.9 330.7 230.8 323L190.3 279C182.9 271 188.6 258 199.5 258H226V196C226 186.1 234.1 178 244 178Z"
+    fill="#FFFFFF"
+  />
+</svg>
